@@ -21,7 +21,7 @@
     "style-loader": "^1.0.0",
     "webpack": "^4.39.2",
     "webpack-cli": "^4.10.0",
-    "webpack-dev-server": "^5.2.6"
+    "webpack-dev-server": "^6.2.1"
   },
   "dependencies": {
     "react": "^16.9.0",
